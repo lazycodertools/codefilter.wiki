@@ -1,3 +1,3 @@
-# 2022.1.22.0 
+# 2022.1.23.0 
 
 First release of the free edition
